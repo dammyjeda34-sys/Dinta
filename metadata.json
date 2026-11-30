@@ -1,0 +1,6 @@
+{
+  "name": "Dinta - Enterprise Field Operations Platform",
+  "description": "One command center for every campaign. Dinta empowers enterprise field activations, retail audits, RTM, and distributor operations across Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
